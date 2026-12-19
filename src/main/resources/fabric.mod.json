@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "chaosmod",
+	"version": "${version}",
+	"name": "Total Chaos",
+	"description": "Explosions, screams, swamp ogres, plasma knights, crunch chips, dramatic brawlers, smoke and throwable poop. You will not last a minute.",
+	"authors": [
+		"Chaos Goblin"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/chaosmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.chaosmod.ChaosMod"
+		],
+		"client": [
+			"com.chaosmod.client.ChaosModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": ">=1.21 <=1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
